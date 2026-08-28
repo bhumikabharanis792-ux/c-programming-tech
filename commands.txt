@@ -1,0 +1,5 @@
+ cc file.c
+ .\a.exe
+ gcc -I. main.c mathops.c -o main
+ gcc -I. main.c bio.c -o main
+ 
